@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { getFitMessage, type FitNeed } from "@/lib/fit";
+import { TransformationStory } from "@/components/TransformationStory";
 
 const needs: { id: FitNeed; label: string; note: string }[] = [
   { id: "look", label: "המראה", note: "חזיתות, צבע, ידיות או תחושה מיושנת" },
@@ -27,6 +28,8 @@ export default function Home() {
       <div className="hero-copy"><p className="eyebrow">התחלה טובה היא אבחון נכון</p><h1>לא מחליפים מטבח.<br/><em>מחזירים לו פנים.</em></h1><p className="intro">לפני שמפרקים הכול, בודקים מה באמת צריך להשתנות — ובוחרים את רמת השדרוג שנכונה למטבח, לבית ולתקציב.</p><div className="actions"><a className="button" href="#fit">בדיקת התאמה לשדרוג המטבח <b>←</b></a><a className="text-link" href="#method">כך מתחילים <span>↙</span></a></div><p className="micro">כמה שאלות קצרות כדי להבין אם שיחת התאמה רלוונטית לשלב שלכם.</p></div>
       <div className="hero-art" role="img" aria-label="הדמיית מטבח מודרני להמחשה בלבד"><div className="art-tag">הדמיה להמחשה בלבד</div><div className="sun"></div><div className="wall"></div><div className="shelf"><i></i><i></i><i></i></div><div className="cabinet top-cabinet"><span></span><span></span></div><div className="counter"><div className="vase"></div><div className="board"></div></div><div className="cabinet base-cabinet"><span></span><span></span><span></span></div></div>
     </section>
+
+    <TransformationStory />
 
     <section className="statement"><div className="wrap"><p>מטבח קיים הוא לא בעיה שצריך למחוק.<br/><strong>הוא נקודת התחלה שצריך להבין.</strong></p></div></section>
 
